@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>OneBar Cafe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Chango&family=Poppins:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <a class="brand" href="#top">OneBar</a>
+        <button id="menu-toggle" aria-expanded="false" aria-controls="links">☰</button>
+        <div id="links">
+            <a href="#menu">Menu</a>
+            <a href="#visit">Visit</a>
+        </div>
+    </nav>
+
+    <header id="top">
+        <p id="status">4:00 PM – 12:00 AM</p>
+        <h1>OneBar Cafe</h1>
+        <p>Coffee, non coffee and soda drinks in Lagao.</p>
+        <a class="button" href="#menu">See the menu</a>
+    </header>
+
+    <main>
+        <section id="menu">
+            <h2>Menu</h2>
+            <div class="filters">
+                <button data-filter="all" class="active">All</button>
+                <button data-filter="coffee">Coffee</button>
+                <button data-filter="noncoffee">Non Coffee</button>
+                <button data-filter="soda">Soda</button>
+            </div>
+            <div class="grid">
+                <article class="card" data-category="coffee">
+                    <h3>Coffee</h3>
+                    <ul>
+                        <li><span>Iced Coffee Latte</span><span>₱89</span></li>
+                        <li><span>Iced Caramel</span><span>₱89</span></li>
+                        <li><span>Strawberry Latte</span><span>₱89</span></li>
+                        <li><span>Brown Sugar Cappuccino</span><span>₱89</span></li>
+                        <li><span>Toasted Marshmallow</span><span>₱89</span></li>
+                        <li><span>Spanish Latte</span><span>₱89</span></li>
+                    </ul>
+                </article>
+                <article class="card" data-category="noncoffee">
+                    <h3>Non Coffee</h3>
+                    <ul>
+                        <li><span>Strawberry Milk</span><span>₱89</span></li>
+                        <li><span>Iced Choco</span><span>₱89</span></li>
+                        <li><span>Classic Matcha</span><span>₱89</span></li>
+                        <li><span>Creamy Biscoff</span><span>₱89</span></li>
+                        <li><span>Berry Matcha</span><span>₱89</span></li>
+                        <li><span>Choco Berry</span><span>₱89</span></li>
+                    </ul>
+                </article>
+                <article class="card" data-category="soda">
+                    <h3>Soda Drinks</h3>
+                    <ul>
+                        <li><span>Mango Soda</span><span>₱79</span></li>
+                        <li><span>Strawberry Soda</span><span>₱79</span></li>
+                        <li><span>Sunset Soda</span><span>₱79</span></li>
+                        <li><span>Pink Orange Soda</span><span>₱79</span></li>
+                        <li><span>Mango Orange Soda</span><span>₱79</span></li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer id="visit">
+        <h2>Visit us</h2>
+        <p>Open 4:00 PM to 12:00 AM</p>
+        <p>Ladrera St., Lagao, General Santos City</p>
+        <p>
+            <a href="https://www.facebook.com/share/1JgGtYx8wT/">Facebook</a> ·
+            <a href="https://www.instagram.com/onebarcafeph">Instagram</a>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
